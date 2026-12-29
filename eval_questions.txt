@@ -1,0 +1,75 @@
+# Dataset Pertanyaan Evaluasi RAG - Gym & Nutrisi
+# Gavin Prasetya - UMN 2026
+# Total: 40 pertanyaan (5 per dokumen x 8 dokumen)
+
+# ============================================================
+# 1. WHO Global Action Plan on Physical Activity (GAPPA) 2018
+# ============================================================
+Berapa persen target pengurangan ketidakaktifan fisik secara global pada tahun 2030?
+Apa saja empat area aksi utama dalam rencana aksi global aktivitas fisik 2018–2030?
+Berapa menit aktivitas fisik aerobik intensitas sedang yang direkomendasikan per minggu untuk orang dewasa?
+Apa yang dimaksud dengan aktivitas fisik intensitas sedang?
+Apa manfaat aktivitas fisik reguler bagi kesehatan kardiovaskular?
+
+# ============================================================
+# 2. ACSM Guidelines for Exercise Testing and Prescription Ed.11
+# ============================================================
+Apa kepanjangan dari prinsip FITT-VP dalam pedoman latihan fisik?
+Berapa frekuensi latihan kekuatan otot per minggu yang direkomendasikan untuk orang dewasa?
+Berapa set dan repetisi latihan beban yang direkomendasikan untuk pemula?
+Apa yang dimaksud dengan progressive overload dalam latihan beban?
+Berapa intensitas latihan aerobik dalam persentase denyut jantung maksimal untuk kategori sedang?
+
+# ============================================================
+# 3. Physical Activity Guidelines for Americans 2018 (HHS)
+# ============================================================
+Berapa menit aktivitas fisik intensitas tinggi per minggu yang direkomendasikan untuk orang dewasa?
+Berapa menit aktivitas fisik per hari yang direkomendasikan untuk anak-anak usia 6–17 tahun?
+Apa yang dimaksud dengan aktivitas fisik penguatan otot?
+Apa manfaat aktivitas fisik bagi kesehatan mental?
+Berapa hari per minggu aktivitas penguatan otot direkomendasikan untuk orang dewasa?
+
+# ============================================================
+# 4. ACSM Position Stand: Nutrition and Athletic Performance
+# ============================================================
+Berapa gram protein per kilogram berat badan per hari yang direkomendasikan untuk atlet kekuatan?
+Berapa gram karbohidrat per kilogram berat badan per hari yang direkomendasikan untuk atlet daya tahan?
+Dalam berapa jam setelah latihan konsumsi protein direkomendasikan untuk mendukung pemulihan otot?
+Apa fungsi lemak dalam diet atlet?
+Berapa kebutuhan energi harian untuk atlet daya tahan intensitas tinggi?
+
+# ============================================================
+# 5. USDA Dietary Guidelines for Americans 2020–2025
+# ============================================================
+Berapa persen total kalori harian yang direkomendasikan berasal dari lemak jenuh?
+Berapa gram gula tambahan maksimal yang direkomendasikan per hari?
+Apa rekomendasi konsumsi biji-bijian utuh dalam pola makan sehat?
+Berapa porsi protein hewani yang direkomendasikan per minggu untuk orang dewasa?
+Apa yang dimaksud dengan pola makan sehat?
+
+# ============================================================
+# 6. Pedoman Gizi Seimbang - Kementerian Kesehatan RI 2014
+# ============================================================
+Berapa Angka Kecukupan Gizi protein yang direkomendasikan untuk laki-laki usia 19–29 tahun?
+Apa yang dimaksud dengan Tumpeng Gizi Seimbang?
+Berapa porsi nasi atau sumber karbohidrat yang direkomendasikan per hari untuk orang dewasa?
+Apa saja 10 pesan gizi seimbang?
+Berapa liter air minum per hari yang direkomendasikan untuk orang dewasa?
+
+# ============================================================
+# 7. AHA Dietary Guidance to Improve Cardiovascular Health 2021
+# ============================================================
+Berapa batasan konsumsi natrium per hari yang direkomendasikan untuk kesehatan jantung?
+Jenis lemak apa yang direkomendasikan sebagai pengganti lemak jenuh dalam pola makan sehat jantung?
+Berapa porsi ikan berlemak per minggu yang direkomendasikan untuk kesehatan kardiovaskular?
+Apa rekomendasi mengenai konsumsi makanan ultra-olahan dalam pola makan sehat jantung?
+Apa manfaat konsumsi biji-bijian utuh bagi kesehatan jantung?
+
+# ============================================================
+# 8. WHO Healthy Diet Guidelines
+# ============================================================
+Berapa gram buah dan sayuran per hari yang direkomendasikan untuk diet sehat?
+Berapa persen total energi harian dari gula bebas yang direkomendasikan?
+Berapa gram garam per hari yang direkomendasikan untuk orang dewasa?
+Apa rekomendasi mengenai konsumsi lemak trans dalam diet sehat?
+Berapa persen total energi harian dari lemak jenuh yang direkomendasikan?

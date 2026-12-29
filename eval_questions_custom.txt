@@ -1,0 +1,22 @@
+# Dataset Pertanyaan Simpel - Buatan Sendiri
+# Gavin Prasetya - UMN 2026
+# Pertanyaan umum yang biasa ditanyakan orang awam seputar gym dan nutrisi
+# Total: 10 pertanyaan
+
+# ============================================================
+# Pertanyaan Umum Gym
+# ============================================================
+Apa itu gym dan apa saja yang biasanya dilakukan di sana?
+Apa manfaat rutin berolahraga bagi kesehatan tubuh?
+Berapa kali seminggu sebaiknya seseorang berolahraga untuk pemula?
+Apa perbedaan latihan kardio dan latihan beban?
+Apakah berolahraga setiap hari itu baik atau justru berbahaya bagi tubuh?
+
+# ============================================================
+# Pertanyaan Umum Nutrisi
+# ============================================================
+Bagaimana cara menerapkan pola makan sehat sehari-hari?
+Berapa banyak air putih yang harus diminum setiap hari?
+Apakah makan malam sebelum tidur bisa menyebabkan berat badan naik?
+Makanan apa yang baik dikonsumsi sebelum dan sesudah olahraga?
+Apakah perlu mengonsumsi suplemen protein seperti whey untuk bisa berotot?

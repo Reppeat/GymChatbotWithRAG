@@ -1,0 +1,75 @@
+# Dataset Pertanyaan Evaluasi RAG - Gym & Nutrisi
+# Gavin Prasetya - UMN 2026
+# Total: 40 pertanyaan (5 per dokumen x 8 dokumen)
+
+# ============================================================
+# 1. WHO GAPPA Physical Activity 2018
+# ============================================================
+Berapa menit aktivitas fisik aerobik intensitas sedang yang direkomendasikan per minggu untuk orang dewasa?
+Berapa menit aktivitas fisik per hari yang direkomendasikan untuk anak dan remaja usia 5-17 tahun?
+Berapa hari minimal per minggu orang dewasa harus melakukan latihan penguatan otot?
+Apa yang dimaksud dengan aktivitas fisik intensitas tinggi dan berikan contohnya?
+Apa saja manfaat aktivitas fisik bagi kesehatan kardiovaskular?
+
+# ============================================================
+# 2. ACSM Guidelines for Exercise Testing and Prescription Ed.11
+# ============================================================
+Apa kepanjangan dari prinsip FITT-VP dalam pedoman latihan fisik?
+Berapa set dan repetisi yang direkomendasikan untuk latihan hipertrofi otot?
+Apa yang dimaksud dengan progressive overload dalam latihan beban?
+Berapa frekuensi latihan aerobik per minggu yang direkomendasikan untuk kebugaran kardiovaskular?
+Berapa intensitas latihan aerobik dalam persentase denyut jantung maksimal untuk kategori sedang?
+
+# ============================================================
+# 3. HHS Physical Activity Guidelines for Americans 2018
+# ============================================================
+Berapa menit aktivitas fisik intensitas tinggi per minggu yang direkomendasikan untuk orang dewasa?
+Berapa menit aktivitas fisik per hari yang direkomendasikan untuk anak usia 6-17 tahun?
+Berapa hari per minggu latihan penguatan otot direkomendasikan untuk orang dewasa?
+Apa yang dimaksud dengan perilaku sedentary dan apa dampaknya bagi kesehatan?
+Apa manfaat aktivitas fisik untuk pencegahan kanker?
+
+# ============================================================
+# 4. ACSM Position Stand: Nutrition and Athletic Performance
+# ============================================================
+Berapa gram protein per kilogram berat badan per hari yang direkomendasikan untuk atlet kekuatan?
+Berapa gram karbohidrat per kilogram berat badan per hari untuk atlet dengan latihan intensif 1-3 jam?
+Berapa gram protein yang direkomendasikan untuk dikonsumsi setelah latihan?
+Apa yang dimaksud dengan energy availability dalam nutrisi olahraga?
+Berapa dosis kreatin monohidrat yang direkomendasikan untuk fase loading?
+
+# ============================================================
+# 5. USDA Dietary Guidelines for Americans 2020-2025
+# ============================================================
+Berapa persen karbohidrat dari total kalori harian yang direkomendasikan?
+Berapa gram gula tambahan maksimal yang direkomendasikan per hari?
+Berapa miligram natrium maksimal yang direkomendasikan per hari?
+Berapa kebutuhan kalori harian pria dewasa aktif usia 19-30 tahun?
+Berapa gram serat harian yang direkomendasikan untuk orang dewasa?
+
+# ============================================================
+# 6. Pedoman Gizi Seimbang Kemenkes RI
+# ============================================================
+Berapa Angka Kecukupan Gizi protein untuk laki-laki usia 19-29 tahun?
+Berapa batas maksimal konsumsi gula per hari dalam Pedoman Gizi Seimbang?
+Berapa batas maksimal konsumsi garam per hari dalam Pedoman Gizi Seimbang?
+Apa yang dimaksud dengan Tumpeng Gizi Seimbang?
+Apa saja 10 pesan gizi seimbang?
+
+# ============================================================
+# 7. AHA Dietary Guidance to Improve Cardiovascular Health 2021
+# ============================================================
+Berapa persen lemak jenuh maksimal dari total kalori yang direkomendasikan untuk kesehatan jantung?
+Berapa miligram natrium per hari yang direkomendasikan untuk individu berisiko tinggi penyakit jantung?
+Berapa porsi ikan berlemak per minggu yang direkomendasikan untuk kesehatan kardiovaskular?
+Apa yang dimaksud dengan makanan ultra-olahan dan mengapa harus dibatasi?
+Apa perbedaan pola makan Mediterranean dan pola makan DASH?
+
+# ============================================================
+# 8. WHO Healthy Diet Guidelines
+# ============================================================
+Berapa gram buah dan sayuran per hari yang direkomendasikan untuk diet sehat?
+Berapa gram garam per hari yang direkomendasikan untuk orang dewasa?
+Berapa persen gula bebas dari total energi yang direkomendasikan?
+Apa yang dimaksud dengan gula bebas dalam panduan diet sehat?
+Apa dampak konsumsi garam berlebih bagi kesehatan?

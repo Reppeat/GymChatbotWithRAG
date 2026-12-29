@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Palet hangat: kertas hangat + teks batu + aksen tanah liat.
+   Dipilih supaya tidak terlihat seperti template dashboard generik. */
+:root {
+  --background: #f6f4f1;
+  --foreground: #22201d;
+
+  --accent: #9a5b3c;
+  --accent-dark: #7d4830;
+  --accent-soft: #f2e6dd;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-dark: var(--accent-dark);
+  --color-accent-soft: var(--accent-soft);
+  --color-ok: #4f7a5b;
+  --color-warn: #b8863b;
+  --color-bad: #a4503f;
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}

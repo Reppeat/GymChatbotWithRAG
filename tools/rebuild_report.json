@@ -1,0 +1,354 @@
+[
+  {
+    "folder": "chroma_db_cs64_ov0_k3",
+    "chunk_size": 64,
+    "overlap": 0,
+    "top_k": 3,
+    "chunks": 34091,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [],
+      "latihan untuk otot lengan atas": [
+        "0031_barbell-curl.txt",
+        "0418_dumbbell-standing-concentration-curl.txt",
+        "0643_overhead-triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": [
+        "1719_barbell-incline-close-grip-bench-press.txt",
+        "2187_barbell-reverse-close-grip-bench-press.txt",
+        "1256_barbell-reverse-grip-decline-bench-press.txt"
+      ]
+    },
+    "seconds": 345.9,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs64_ov6_k5",
+    "chunk_size": 64,
+    "overlap": 10,
+    "top_k": 5,
+    "chunks": 34354,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [],
+      "latihan untuk otot lengan atas": [
+        "0394_dumbbell-seated-kickback.txt",
+        "0402_dumbbell-seated-preacher-curl.txt",
+        "0430_dumbbell-standing-triceps-extension.txt"
+      ],
+      "gambar latihan bench press": [
+        "1626_smith-machine-reverse-decline-close-grip-bench-press.txt",
+        "1620_dumbbell-incline-one-arm-hammer-press-on-exercise-ball.txt",
+        "1719_barbell-incline-close-grip-bench-press.txt"
+      ]
+    },
+    "seconds": 353.7,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs128_ov0_k3",
+    "chunk_size": 128,
+    "overlap": 0,
+    "top_k": 3,
+    "chunks": 14227,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [],
+      "latihan untuk otot lengan atas": [
+        "0320_dumbbell-incline-hammer-curl.txt",
+        "0365_dumbbell-over-bench-neutral-wrist-curl.txt",
+        "1672_dumbbell-one-arm-zottman-preacher-curl.txt"
+      ],
+      "gambar latihan bench press": []
+    },
+    "seconds": 287.2,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs128_ov13_k5",
+    "chunk_size": 128,
+    "overlap": 10,
+    "top_k": 5,
+    "chunks": 14227,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [],
+      "latihan untuk otot lengan atas": [
+        "0418_dumbbell-standing-concentration-curl.txt",
+        "1656_dumbbell-biceps-curl-v-sit-on-bosu-ball.txt",
+        "1664_dumbbell-high-curl.txt"
+      ],
+      "gambar latihan bench press": []
+    },
+    "seconds": 290.0,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs256_ov0_k3",
+    "chunk_size": 256,
+    "overlap": 0,
+    "top_k": 3,
+    "chunks": 7201,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0743_sled-hack-squat.txt",
+        "0755_smith-hack-squat.txt",
+        "3142_smith-sumo-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": []
+    },
+    "seconds": 269.2,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs256_ov25_k5",
+    "chunk_size": 256,
+    "overlap": 10,
+    "top_k": 5,
+    "chunks": 7201,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0743_sled-hack-squat.txt",
+        "0755_smith-hack-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": []
+    },
+    "seconds": 269.5,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs256_ov50_k10",
+    "chunk_size": 256,
+    "overlap": 20,
+    "top_k": 10,
+    "chunks": 7201,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0743_sled-hack-squat.txt",
+        "0755_smith-hack-squat.txt",
+        "3142_smith-sumo-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": [
+        "1300_lever-decline-chest-press.txt",
+        "1257_barbell-reverse-grip-incline-bench-press.txt"
+      ]
+    },
+    "seconds": 269.7,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs256_ov77_k5",
+    "chunk_size": 256,
+    "overlap": 30,
+    "top_k": 5,
+    "chunks": 7201,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0743_sled-hack-squat.txt",
+        "0755_smith-hack-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": []
+    },
+    "seconds": 271.9,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs512_ov0_k3",
+    "chunk_size": 512,
+    "overlap": 0,
+    "top_k": 3,
+    "chunks": 3630,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": [
+        "1300_lever-decline-chest-press.txt"
+      ]
+    },
+    "seconds": 259.0,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs512_ov50_k5",
+    "chunk_size": 512,
+    "overlap": 10,
+    "top_k": 5,
+    "chunks": 3630,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt",
+        "0743_sled-hack-squat.txt",
+        "3142_smith-sumo-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": [
+        "1300_lever-decline-chest-press.txt",
+        "1257_barbell-reverse-grip-incline-bench-press.txt",
+        "1254_band-bench-press.txt"
+      ]
+    },
+    "seconds": 261.9,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs512_ov100_k10",
+    "chunk_size": 512,
+    "overlap": 20,
+    "top_k": 10,
+    "chunks": 3630,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt",
+        "0743_sled-hack-squat.txt",
+        "3142_smith-sumo-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": [
+        "1300_lever-decline-chest-press.txt",
+        "1257_barbell-reverse-grip-incline-bench-press.txt",
+        "1254_band-bench-press.txt"
+      ]
+    },
+    "seconds": 262.8,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs512_ov154_k5",
+    "chunk_size": 512,
+    "overlap": 30,
+    "top_k": 5,
+    "chunks": 3630,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt",
+        "0743_sled-hack-squat.txt",
+        "3142_smith-sumo-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0986_band-one-arm-overhead-biceps-curl.txt",
+        "0643_overhead-triceps-stretch.txt",
+        "0817_triceps-stretch.txt"
+      ],
+      "gambar latihan bench press": [
+        "1300_lever-decline-chest-press.txt",
+        "1257_barbell-reverse-grip-incline-bench-press.txt"
+      ]
+    },
+    "seconds": 258.6,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs1024_ov0_k3",
+    "chunk_size": 1024,
+    "overlap": 0,
+    "top_k": 3,
+    "chunks": 1553,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0817_triceps-stretch.txt",
+        "0975_band-close-grip-push-up.txt",
+        "1684_dumbbell-step-up-single-leg-balance-with-bicep-curl.txt"
+      ],
+      "gambar latihan bench press": []
+    },
+    "seconds": 221.0,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs1024_ov100_k5",
+    "chunk_size": 1024,
+    "overlap": 10,
+    "top_k": 5,
+    "chunks": 1553,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt",
+        "0770_smith-squat.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0817_triceps-stretch.txt",
+        "0975_band-close-grip-push-up.txt",
+        "1684_dumbbell-step-up-single-leg-balance-with-bicep-curl.txt"
+      ],
+      "gambar latihan bench press": [
+        "1743_dumbbell-twisting-bench-press.txt"
+      ]
+    },
+    "seconds": 220.7,
+    "ok": true
+  },
+  {
+    "folder": "chroma_db_cs1024_ov200_k10",
+    "chunk_size": 1024,
+    "overlap": 20,
+    "top_k": 10,
+    "chunks": 1553,
+    "exercises": 1324,
+    "probe": {
+      "cara melakukan squat": [
+        "0755_smith-hack-squat.txt",
+        "0770_smith-squat.txt",
+        "0786_squat-jerk.txt"
+      ],
+      "latihan untuk otot lengan atas": [
+        "0817_triceps-stretch.txt",
+        "0975_band-close-grip-push-up.txt",
+        "1684_dumbbell-step-up-single-leg-balance-with-bicep-curl.txt"
+      ],
+      "gambar latihan bench press": [
+        "1743_dumbbell-twisting-bench-press.txt",
+        "1625_smith-machine-decline-close-grip-bench-press.txt",
+        "1272_chest-stretch-with-exercise-ball.txt"
+      ]
+    },
+    "seconds": 222.1,
+    "ok": true
+  }
+]
